@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 140 20% 97%;
+    --foreground: 160 30% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 30% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 30% 10%;
+
+    --primary: 152 60% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 45 90% 55%;
+    --secondary-foreground: 30 40% 15%;
+
+    --muted: 140 15% 92%;
+    --muted-foreground: 160 10% 45%;
+
+    --accent: 200 70% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 15% 88%;
+    --input: 140 15% 88%;
+    --ring: 152 60% 42%;
+
+    --radius: 0.75rem;
+
+    --eco-green: 152 60% 42%;
+    --eco-green-light: 148 50% 92%;
+    --eco-yellow: 45 90% 55%;
+    --eco-blue: 200 70% 50%;
+    --eco-orange: 25 85% 55%;
+    --eco-leaf: 130 45% 55%;
+    --eco-earth: 30 25% 35%;
+
+    --gradient-eco: linear-gradient(135deg, hsl(152 60% 42%), hsl(130 45% 55%));
+    --gradient-sun: linear-gradient(135deg, hsl(45 90% 55%), hsl(25 85% 55%));
+    --gradient-sky: linear-gradient(135deg, hsl(200 70% 50%), hsl(180 55% 45%));
+    --gradient-hero: linear-gradient(135deg, hsl(152 60% 35%), hsl(200 70% 45%));
+
+    --shadow-eco: 0 4px 20px -4px hsl(152 60% 42% / 0.25);
+    --shadow-card: 0 2px 12px -2px hsl(160 30% 10% / 0.08);
+    --shadow-elevated: 0 8px 30px -8px hsl(160 30% 10% / 0.12);
+
+    --font-display: 'Nunito', sans-serif;
+    --font-body: 'Space Grotesk', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 152 60% 42%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 140 15% 92%;
+    --sidebar-accent-foreground: 160 30% 10%;
+    --sidebar-border: 140 15% 88%;
+    --sidebar-ring: 152 60% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 800;
+  }
+}
+
+@layer utilities {
+  .gradient-eco {
+    background: var(--gradient-eco);
+  }
+  .gradient-sun {
+    background: var(--gradient-sun);
+  }
+  .gradient-sky {
+    background: var(--gradient-sky);
+  }
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .shadow-eco {
+    box-shadow: var(--shadow-eco);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+}
